@@ -113,24 +113,39 @@ The system will use a central database for storing all relevant data about truck
 PlantUML Diagram
 
 `@startuml`
+
 `actor Shipper`
+
 `actor Dispatcher`
+
 `actor Driver`
 
 `Shipper -> LoadBoardIntegration : Post Load`
+
 `LoadBoardIntegration -> DispatchOptimization : Filter Available Loads`
+
 `DispatchOptimization -> RateModule : Calculate/Adjust Rate`
+
 `Dispatcher -> RateModule : Review/Approve Rate`
+
 `RateModule -> DispatchOptimization : Update Rate`
+
 `DispatchOptimization -> Truck : Assign Truck`
+
 `DispatchOptimization -> RouteOptimization : Generate Route`
 
+
 `Truck -> GPSModule : Send Location Data`
+
 `GPSModule -> TrackingModule : Update Truck Status`
+
 `TrackingModule -> Dispatcher : Notify Status Update`
 
+
 `Dispatcher -> ReturnLoadModule : Search for Return Loads`
+
 `ReturnLoadModule -> LoadBoardIntegration : Fetch Potential Loads`
+
 
 `entity Company {`
     `company_id : INT`
@@ -183,9 +198,13 @@ PlantUML Diagram
 `}`
 
 `Loads -up-> Company : "company_id"`
+
 `Loads --> Locations : "origin_id, destination_id"`
+
 `Loads --> Trucks : "truck_id"`
+
 `Loads --> Drivers : "driver_id"`
+
 `@enduml`
 
 
