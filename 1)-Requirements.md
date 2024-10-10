@@ -1,4 +1,4 @@
-Must Have:
+## Must Have:
 
 1. Truck Dispatch Automation:
     * Automatically assign trucks based on load capacity, route, and driver availability.
@@ -32,7 +32,7 @@ Must Have:
     * The system should maximize profitability by ensuring that trucks are dispatched to destinations where a return load can be easily sourced.
     * In the case of poor load availability, negotiate the rate factoring in the cost of fuel, driver time, and potential wear-and-tear.
 
-Should Have:
+## Should Have:
 
 1. Mobile App for Drivers:
     * A mobile app where drivers can see their assigned deliveries, check-in for duty, and get real-time route updates.
@@ -45,14 +45,14 @@ Should Have:
 3. Customizable Rate Templates:
    * Allow shippers or dispatchers to configure customizable rate templates that can be applied to different types of loads or routes.
 
-Could Have:
+## Could Have:
 
 1. AI-Based Load Optimization:
     * Use machine learning algorithms to optimize truck loads and routes based on historical data, weather conditions, and other factors.
 2. Automated Compliance Management:
     * Automatically monitor regulatory requirements for trucking (e.g., driver hours, safety inspections) and flag potential compliance issues.
 
-Won't Have:
+## Won't Have:
 
 1. Multi-Carrier Dispatching:
    * Managing dispatches across multiple fleets or trucking companies (outside the scope of the initial design).
