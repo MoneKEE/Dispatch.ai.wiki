@@ -1,4 +1,4 @@
-# Welcome to the Freight-Dispatcher wiki!
+# Welcome to the Dispatch.ai wiki!
 
 ## Background
 
